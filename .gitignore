@@ -1,0 +1,13 @@
+# Secrets - never commit real keys
+.env
+rematch/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local test outputs and scratch scripts
+test_run.log
+scratch/
